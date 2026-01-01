@@ -53,14 +53,35 @@ This project was developed as part of a **React Native Developer Internship assi
 ---
 
 ## ▶️ Running the Project
+### Prerequisites
+Make sure you have the following installed:
+- Node.js (v18 or later recommended)
+- npm or yarn
 
+---
+
+### Setup Instructions
+
+1. Clone the repository:
 ```bash
+git clone https://github.com/Akshat23232/fetal-tracker-pro.git
+Navigate into the project directory:
+
+bash
+Copy code
+cd fetal-tracker-pro
+Install dependencies:
+
+bash
+Copy code
 npm install
+Start the development server:
+
+bash
+Copy code
 npm run dev
+Open the app in your browser:
 
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+arduino
+Copy code
+http://localhost:5173
